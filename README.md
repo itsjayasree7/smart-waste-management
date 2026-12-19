@@ -28,3 +28,43 @@ A full-stack web application that allows citizens to report uncollected garbage 
    ```bash
    git clone [https://github.com/itsjayasree7/smart-waste-management.git](https://github.com/itsjayasree7/smart-waste-management.git)
    cd smart-waste-management
+   ```
+2. Install backend dependencies and start the server:
+   ```bash
+   cd server
+   npm install
+   npm run dev
+   ```
+3. Install frontend dependencies and start the client:
+   ```bash
+   cd ../client
+   npm install
+   npm run dev
+   ```
+
+## Environment Variables
+
+### Backend (`server/.env`)
+- `PORT`
+- `MONGO_URI`
+- `JWT_SECRET`
+
+### Frontend (`client/.env`)
+- `VITE_API_URL`
+
+## API Endpoints
+
+| Method | Endpoint | Access | Description |
+| :--- | :--- | :--- | :--- |
+| POST | `/api/auth/register` | Public | Register a new user or admin |
+| POST | `/api/auth/login` | Public | Login and receive JWT |
+| POST | `/api/reports` | User | Create a new waste report |
+| GET | `/api/reports/my` | User | Get logged-in user's reports |
+| PUT | `/api/reports/:id` | User | Edit own report (only if `Reported`) |
+| GET | `/api/reports` | Admin | View all reports (optional `?status=`) |
+| PATCH | `/api/reports/:id/status` | Admin | Update report status |
+| DELETE | `/api/reports/:id` | User / Admin | Delete report |
+
+## Test Logins
+- **User:** `user@test.com` / `123456`
+- **Admin:** `admin@test.com` / `123456`
