@@ -2,6 +2,12 @@
 
 A full-stack web application that allows citizens to report uncollected garbage in their area and enables municipality administrators to track, filter, and update waste collection requests.
 
+## Live Demo
+- **Frontend:** [https://smart-waste-frontend-7h65.onrender.com](https://smart-waste-frontend-7h65.onrender.com)
+- **Backend API:** [https://smart-waste-backend-jv4y.onrender.com](https://smart-waste-backend-jv4y.onrender.com)
+
+*(Note: Hosted on Render's free tier—the initial request may take 30–50 seconds while the server wakes up.)*
+
 ## Features
 
 ### Citizen (User)
@@ -21,6 +27,7 @@ A full-stack web application that allows citizens to report uncollected garbage 
 - **Frontend:** React (Vite), React Router DOM, Fetch API, CSS
 - **Backend:** Node.js, Express.js, Mongoose, JWT, bcryptjs
 - **Database:** MongoDB Atlas
+- **Deployment:** Render (Web Service & Static Site)
 
 ## Setup Steps
 
